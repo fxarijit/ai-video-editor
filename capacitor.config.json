@@ -1,0 +1,8 @@
+{
+  "appId": "com.aivideo.editor",
+  "appName": "AI Video Editor",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
